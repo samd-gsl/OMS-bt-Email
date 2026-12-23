@@ -2,10 +2,10 @@
 
 Hosted assets for the Ginesys OMS (formerly Browntape) mobile app launch email.
 
-- Sending HTML: `email.html` (all images load from GitHub Pages)
+- Sending HTML: `email.html` (images load from raw.githubusercontent.com)
 
 ## Image links
 
-- https://samd-gsl.github.io/OMS-bt-Email/images/app-store-badge.png
-- https://samd-gsl.github.io/OMS-bt-Email/images/google-play-badge.png
-- https://samd-gsl.github.io/OMS-bt-Email/images/oms-hero-banner.jpg
+- https://raw.githubusercontent.com/samd-gsl/OMS-bt-Email/main/images/app-store-badge.png
+- https://raw.githubusercontent.com/samd-gsl/OMS-bt-Email/main/images/google-play-badge.png
+- https://raw.githubusercontent.com/samd-gsl/OMS-bt-Email/main/images/oms-hero-banner.jpg
